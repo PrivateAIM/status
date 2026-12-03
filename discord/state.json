@@ -8,9 +8,9 @@
     "distribute": "success",
     "execute": "partial",
     "node_aggregator-1": "success",
-    "node_default-1": "failed",
-    "node_default-2": "success",
+    "node_default-1": "success",
+    "node_default-2": "failed",
     "results": "partial"
   },
-  "notification_id": "1578111506866896987"
+  "notification_id": "1578115292016549999"
 }
