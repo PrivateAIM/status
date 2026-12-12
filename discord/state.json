@@ -2,7 +2,7 @@
   "webhook_key": "4396f71166f98f9d1d27192ba17de72142a25866aff961f9b2890a024e070e21",
   "message_id": "1567544856602087595",
   "confirmed_statuses": {
-    "check_runner": "success",
+    "check_runner": "failed",
     "login": "failed",
     "upload": "success",
     "distribute": "success",
@@ -12,5 +12,5 @@
     "node_default-2": "success",
     "results": "partial"
   },
-  "notification_id": "1578382218726871041"
+  "notification_id": "1581168114576654489"
 }
