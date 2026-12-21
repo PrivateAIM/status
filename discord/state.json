@@ -6,11 +6,11 @@
     "login": "success",
     "upload": "success",
     "distribute": "success",
-    "execute": "success",
+    "execute": "partial",
     "node_aggregator-1": "success",
-    "node_default-1": "success",
+    "node_default-1": "failed",
     "node_default-2": "success",
-    "results": "success"
+    "results": "partial"
   },
-  "notification_id": "1583781450216513692"
+  "notification_id": "1584581649625124957"
 }
